@@ -26,4 +26,4 @@ The new requirement includes the new version and does not narrow the range, for 
 
 ## Link to the Renovate Discussion
 
-_TBD_
+https://github.com/renovatebot/renovate/discussions/48858
